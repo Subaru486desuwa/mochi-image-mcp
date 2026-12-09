@@ -42,13 +42,13 @@ MOCHI_API_KEY=sk-... MOCHI_SAVE_DIR=~/Pictures/mochi-out node install-ts.mjs --y
 OpenAI compatible base URL 默认为：
 
 ```text
-https://mochiapi.com
+https://api.mochiapi.com
 ```
 
 代码会请求：
 
 ```text
-https://mochiapi.com/v1/images/generations
+https://api.mochiapi.com/v1/images/generations
 ```
 
 ---
@@ -87,7 +87,7 @@ https://mochiapi.com/v1/images/generations
 | 变量 | 默认值 | 说明 |
 |------|--------|------|
 | `MOCHI_API_KEY` | 空 | MochiAPI token |
-| `MOCHI_BASEURL` | `https://mochiapi.com` | MochiAPI base URL |
+| `MOCHI_BASEURL` | `https://api.mochiapi.com` | MochiAPI base URL |
 | `MOCHI_MODEL` | `gpt-image-2` | 默认模型 |
 | `MOCHI_SAVE_DIR_ROOT` | `~/Pictures/mochi-out` | 输出安全根目录 |
 | `MOCHI_SAVE_DIR` | = `MOCHI_SAVE_DIR_ROOT` | 默认输出目录 |

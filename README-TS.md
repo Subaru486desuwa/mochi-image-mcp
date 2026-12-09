@@ -35,7 +35,7 @@ MOCHI_API_KEY=sk-... MOCHI_SAVE_DIR=~/Pictures/mochi-out node install-ts.mjs --y
 | 变量 | 默认值 | 说明 |
 |------|--------|------|
 | `MOCHI_API_KEY` | 空 | MochiAPI token，建议使用 `vip2_img` 分组 |
-| `MOCHI_BASEURL` | `https://mochiapi.com` | OpenAI compatible base，代码会请求 `${MOCHI_BASEURL}/v1/images/generations` |
+| `MOCHI_BASEURL` | `https://api.mochiapi.com` | OpenAI compatible base，代码会请求 `${MOCHI_BASEURL}/v1/images/generations` |
 | `MOCHI_MODEL` | `gpt-image-2` | 默认模型；2K/4K 自动切到 `gpt-image-2-pro` |
 | `MOCHI_SAVE_DIR_ROOT` | `~/Pictures/mochi-out` | 输出安全根目录 |
 | `MOCHI_SAVE_DIR` | = `MOCHI_SAVE_DIR_ROOT` | 默认输出目录 |
