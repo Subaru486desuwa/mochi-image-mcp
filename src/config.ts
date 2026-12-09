@@ -9,7 +9,7 @@ const envAny = (keys: readonly string[], d = ""): string => {
 };
 const flag = (v: string): boolean => ["1", "true", "yes"].includes(v.trim().toLowerCase());
 
-export const DEFAULT_BASEURL: string = envAny(["MOCHI_BASEURL", "MICU_BASEURL"], "https://mochiapi.com");
+export const DEFAULT_BASEURL: string = envAny(["MOCHI_BASEURL", "MICU_BASEURL"], "https://api.mochiapi.com");
 export const API_KEY: string = envAny(["MOCHI_API_KEY", "MICU_API_KEY"], "");
 export const DEFAULT_MODEL: string = envAny(["MOCHI_MODEL", "MICU_MODEL"], "gpt-image-2");
 export const TRUST_ENV_PROXY: boolean = flag(envAny(["MOCHI_USE_SHELL_PROXY", "MICU_USE_SHELL_PROXY"]));

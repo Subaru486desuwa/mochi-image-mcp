@@ -33,7 +33,7 @@ import readline from "node:readline";
 import { fileURLToPath } from "node:url";
 
 const NODE_MIN = 20;
-const DEFAULT_BASEURL = "https://mochiapi.com";
+const DEFAULT_BASEURL = "https://api.mochiapi.com";
 const DEFAULT_MCP_NAME = "mochi-image";
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)));
